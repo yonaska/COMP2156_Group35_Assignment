@@ -2,3 +2,4 @@ COMP 2156 – DevOps for System Administration is a course aimed at equipping st
 DevOps integrates development and operations to improve the quality of software delivery.
 DevOps integrates development and operations to improve the quality of software delivery.-3
 DevOps integrates development and operations to improve the quality of software delivery.-4
+DevOps integrates development and operations to improve the quality of software delivery.

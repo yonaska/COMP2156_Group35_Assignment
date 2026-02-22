@@ -2,3 +2,4 @@ DevOps plays a vital role in the software development lifecycle (SDLC) by integr
 DevOps also enhances collaboration across teams and boosts innovation.
 3. DevOps also enhances collaboration across teams and boosts innovation.
 4. DevOps also enhances collaboration across teams and boosts innovation.
+DevOps also enhances collaboration across teams and boosts innovation.
