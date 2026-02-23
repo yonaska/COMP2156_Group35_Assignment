@@ -1,0 +1,1 @@
+The SDLC involves planning, creating, testing, and deploying software in a systematic way. DevOps helps automate and improve this cycle.
